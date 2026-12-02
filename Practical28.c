@@ -1,0 +1,38 @@
+#include <stdio.h>
+
+// Define structure for a complex number
+struct Complex {
+    float real;
+    float imag;
+};
+
+int main() {
+    struct Complex num1, num2, sum;
+
+    // Input first complex number
+    printf("Enter first complex number:\n");
+    printf("Real part: ");
+    scanf("%f", &num1.real);
+    printf("Imaginary part: ");
+    scanf("%f", &num1.imag);
+
+    // Input second complex number
+    printf("\nEnter second complex number:\n");
+    printf("Real part: ");
+    scanf("%f", &num2.real);
+    printf("Imaginary part: ");
+    scanf("%f", &num2.imag);
+
+    // Add real and imaginary parts separately
+    sum.real = num1.real + num2.real;
+    sum.imag = num1.imag + num2.imag;
+
+    // Display result
+    if (sum.imag >= 0) {
+        printf("\nSum = %.2f + %.2fi\n", sum.real, sum.imag);
+    } else {
+        printf("\nSum = %.2f - %.2fi\n", sum.real, -sum.imag);
+    }
+
+    return 0;
+}
